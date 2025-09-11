@@ -2,7 +2,8 @@
 Página dinâmica para divulgação da MANHATTAN COFFEE HOUSE
 
 ## Funcionalidades
-
+* Formulários HTML (envio de dados para o back-end)
+  
 ## Tecnologias Utilizadas
 * HTML
 * CSS
