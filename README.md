@@ -1,5 +1,5 @@
 # Agencia-de-Viagens
-Página dinâmica para divulgação da MANHATTAN COFFEE HOUSE
+Página dinâmica para divulgação da AGÊNCIA DE VIAGENS
 
 ## Funcionalidades
 * Formulários HTML (envio de dados para o back-end)
